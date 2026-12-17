@@ -1,0 +1,56 @@
+{
+    "name": "clesson-de/silverstripe-json-ld",
+    "description": "Collects schema.org JSON-LD data from pages and optional Elemental blocks and renders it as one script block.",
+    "type": "silverstripe-vendormodule",
+    "license": "BSD-3-Clause",
+    "keywords": [
+        "silverstripe",
+        "json-ld",
+        "schema.org",
+        "seo",
+        "structured data",
+        "elemental",
+        "fluent"
+    ],
+    "authors": [
+        {
+            "name": "Clesson",
+            "homepage": "https://clesson.de"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-json": "*",
+        "silverstripe/framework": "^6",
+        "silverstripe/cms": "^6",
+        "psr/log": "^3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11",
+        "silverstripe/sqlite3": "^4",
+        "dnadesign/silverstripe-elemental": "^6",
+        "tractorcow/silverstripe-fluent": "^8",
+        "clesson-de/silverstripe-codeguard": "^0.0.3"
+    },
+    "suggest": {
+        "dnadesign/silverstripe-elemental": "Collects JSON-LD data from content blocks.",
+        "tractorcow/silverstripe-fluent": "Adds the current Fluent locale as inLanguage and to the page URLs."
+    },
+    "autoload": {
+        "psr-4": {
+            "Clesson\\JsonLd\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Clesson\\JsonLd\\Tests\\": "tests/php/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "silverstripe/vendor-plugin": true,
+            "silverstripe/recipe-plugin": true
+        }
+    }
+}

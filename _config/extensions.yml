@@ -1,0 +1,9 @@
+---
+Name: json-ld-extensions
+---
+SilverStripe\CMS\Model\SiteTree:
+  extensions:
+    - Clesson\JsonLd\Extensions\SiteTreeJsonLdExtension
+SilverStripe\CMS\Controllers\ContentController:
+  extensions:
+    - Clesson\JsonLd\Extensions\ContentControllerJsonLdExtension
