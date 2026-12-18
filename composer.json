@@ -1,23 +1,28 @@
 {
     "name": "clesson-de/silverstripe-json-ld",
-    "description": "Collects schema.org JSON-LD data from pages and optional Elemental blocks and renders it as one script block.",
+    "description": "Collects schema.org JSON-LD from Silverstripe CMS pages and optional Elemental blocks and renders it as one script block.",
     "type": "silverstripe-vendormodule",
-    "license": "BSD-3-Clause",
     "keywords": [
         "silverstripe",
         "json-ld",
         "schema.org",
         "seo",
-        "structured data",
+        "structured-data",
         "elemental",
         "fluent"
     ],
+    "homepage": "https://github.com/clesson-de/silverstripe-json-ld",
+    "license": "BSD-3-Clause",
     "authors": [
         {
             "name": "Clesson",
             "homepage": "https://clesson.de"
         }
     ],
+    "support": {
+        "issues": "https://github.com/clesson-de/silverstripe-json-ld/issues",
+        "source": "https://github.com/clesson-de/silverstripe-json-ld"
+    },
     "require": {
         "php": "^8.3",
         "ext-json": "*",
