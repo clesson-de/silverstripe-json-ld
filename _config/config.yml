@@ -6,7 +6,6 @@ Clesson\JsonLd\Services\JsonLdCollector:
     page: Clesson\JsonLd\Sources\PageSource
   excluded_page_types:
     SilverStripe\CMS\Model\RedirectorPage: true
-    SilverStripe\ErrorPage\ErrorPage: true
 ---
 Name: json-ld-elemental
 After:
@@ -17,3 +16,13 @@ Only:
 Clesson\JsonLd\Services\JsonLdCollector:
   sources:
     elemental: Clesson\JsonLd\Sources\ElementalSource
+---
+Name: json-ld-errorpage
+After:
+  - '#json-ld-config'
+Only:
+  classexists: SilverStripe\ErrorPage\ErrorPage
+---
+Clesson\JsonLd\Services\JsonLdCollector:
+  excluded_page_types:
+    SilverStripe\ErrorPage\ErrorPage: true
